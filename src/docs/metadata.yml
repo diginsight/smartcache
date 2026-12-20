@@ -1,0 +1,6 @@
+schema: smartdocs-metadata/v1
+space:
+  title: SmartCache
+  icon: "⚡"
+  description: Hybrid, distributed caching with in-memory and Redis storage and configurable data freshness.
+  repository-url: https://github.com/diginsight/smartcache
