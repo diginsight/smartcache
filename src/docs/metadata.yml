@@ -1,5 +1,7 @@
 schema: smartdocs-metadata/v1
 space:
+  id: diginsight.smartcache
+  route-base: /diginsight.smartcache
   title: SmartCache
   icon: "⚡"
   description: Hybrid, distributed caching with in-memory and Redis storage and configurable data freshness.
