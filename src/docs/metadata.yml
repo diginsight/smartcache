@@ -8,7 +8,7 @@ space:
   accent-color: "#e55b10"
   accent-color-dark: "#e55b10"
   header-color: "#b65b05"
-  body-color: "#fdf0e9"
+  body-color: "#fef8f4"
   body-color-dark: "#2b1b16"
   description: Hybrid, distributed caching with in-memory and Redis storage and configurable data freshness.
   repository-url: https://github.com/diginsight/smartcache
